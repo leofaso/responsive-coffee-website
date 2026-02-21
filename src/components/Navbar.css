@@ -1,0 +1,27 @@
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(251, 248, 248, 0.9);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 15px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+
+}
+
+nav a:hover {
+  color: #c49b63;
+}
